@@ -1,39 +1,15 @@
-## Hi there 👋
+# Prem Jaiswal
 
-🎓 **Aspiring Data Scientist** | 💻 **Python Developer** | 📊 **Learning Data Science**
+Final-year B.Tech Information Technology student at MGM University pursuing a multidisciplinary minor in Data Science. I’m seeking Data Engineering and Data Analytics internships.
 
----
+## Selected projects
 
-### 🌱 About Me
-- 📚 Currently learning: **Data Science**, focusing on **NumPy**, **Pandas**, and **Python**
-- 💬 Ask me about: Python basics, data manipulation with Pandas, or file handling
-- ⚡ Fun fact: I love turning small ideas into working projects!
+- **[FinanceIQ](https://github.com/premjaiswal0117/FinanceIQ)** — Team capstone for personal finance analytics. I developed a transaction ETL workflow using pandas and PySpark for cleaning and transformation, PostgreSQL for storage, and Apache Airflow for orchestration.
+- **[E-commerce Sales & Customer Analytics](https://github.com/premjaiswal0117/ecommerce-data-analytics-ml)** — Analyzed retail data with SQL and Python, segmented customers with K-means, and built a [Power BI dashboard](https://www.linkedin.com/feed/update/urn:li:activity:7446932769898725377/).
+- **[Spotify Track Analysis](https://github.com/premjaiswal0117/spotify-data-analysis)** — Cleaned track data and explored relationships between popularity and audio features using pandas, Matplotlib, and Seaborn.
 
----
+## Tools used in my projects
 
-### 🧠 Skills & Tools
-- **Languages:** Python  
-- **Libraries:** NumPy, Pandas  
-- **Concepts:** Data Cleaning, Data Analysis, File Handling  
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook  
+Python, SQL, pandas, PySpark, Apache Airflow, PostgreSQL, MySQL, Power BI, and Git.
 
----
-
-### 📈 GitHub Stats
-![Prem’s GitHub stats](https://github-readme-stats.vercel.app/api?username=premjaiswal0117&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=premjaiswal0117&layout=compact&theme=radical)
-
----
-
-### 📂 Featured Projects
-- 📊 Coming soon: Data Science practice notebooks (NumPy, Pandas)
-
----
-
-### 📫 Connect With Me
-- ✉️ Email: premjaiswal0117@example.com  
-- 🌐 LinkedIn: [Prem Jaiswal](https://www.linkedin.com/in/prem-jaiswal-667074370/)
-
----
-
-⭐ **“Keep learning, keep building — progress comes from practice.”**
+[Connect on LinkedIn](https://www.linkedin.com/in/prem-jaiswal-667074370/)
